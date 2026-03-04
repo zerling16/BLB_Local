@@ -1,0 +1,24 @@
+# .NET
+**/bin/
+**/obj/
+**/appsettings.Development.json
+.vs/
+
+# Node / frontend
+**/node_modules/
+**/.env
+**/.env.*
+**/dist/
+**/.vite/
+**/.cache/
+
+# Rust / Tauri
+**/target/
+**/*.rs.bk
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+**/*.log
